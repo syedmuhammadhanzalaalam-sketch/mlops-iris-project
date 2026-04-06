@@ -1,0 +1,9 @@
+data/
+mlruns/
+mlflow.db
+logs/
+*.log
+__pycache__/
+*.pyc
+.env
+deploy_*.log
